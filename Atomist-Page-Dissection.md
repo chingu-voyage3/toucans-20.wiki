@@ -1,4 +1,6 @@
 Notes and observations about the original [Atomist](https://www.atomist.com/) page.
+## Web Fonts
+* 
 ## Page Slices
 (thank you AlexPR!)
 ### Slice 1 - Nav bar and header
