@@ -1,5 +1,6 @@
 Notes and observations about the original [Atomist](https://www.atomist.com/) page.
-## Page Slices  (thank you AlexPR!)
+## Page Slices
+(thank you AlexPR!)
 ### Slice 1 - Nav bar and header
 [[https://github.com/chingu-voyage3/toucans-20/blob/master/img_slices/1_%20Nav%2BHeader.jpg]]
 Reduces to a "hamburger menu" when viewport is below a certain width.
