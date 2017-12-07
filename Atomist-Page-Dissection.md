@@ -1,6 +1,7 @@
 Notes and observations about the original [Atomist](https://www.atomist.com/) page.
 ## Web Fonts
-* 
+* [Brandon Grotesque (proprietary)](https://www.myfonts.com/fonts/hvdfonts/brandon-grotesque/)
+* [Open Sans (free)](https://fonts.google.com/specimen/Open+Sans)
 ## Page Slices
 (thank you AlexPR!)
 ### Slice 1 - Nav bar and header
