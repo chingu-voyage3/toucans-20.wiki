@@ -1,5 +1,6 @@
 Notes and observations about the original [Atomist](https://www.atomist.com/) page.
 ## Web Fonts
+The page appears to use two web fonts:
 * [Brandon Grotesque (proprietary)](https://www.myfonts.com/fonts/hvdfonts/brandon-grotesque/)
 * [Open Sans (free)](https://fonts.google.com/specimen/Open+Sans)
 ## Page Slices
