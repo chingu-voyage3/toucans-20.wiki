@@ -7,5 +7,5 @@ For reference:
 
 ## Contents
 ### [[Atomist Page Dissection|Atomist Page Dissection]]
-### Project Workflow
-### Project Style Guide
+### [[Project Workflow|Project Workflow]]
+### [[Project Style Guide|Project Style Guide]]
