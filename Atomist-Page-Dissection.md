@@ -1,6 +1,4 @@
-# Atomist Page Dissection
 Notes and observations about the original [Atomist](https://www.atomist.com/) page.
-# Atomist Page Dissection
 ## Page Slices  (thank you AlexPR!)
 ### Slice 1 - Nav bar and header
 ![nav bar and header](https://chingu-voyage3.github.io/toucans-20/img_slices/1_%20Nav%2BHeader.jpg)
