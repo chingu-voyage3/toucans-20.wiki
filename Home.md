@@ -5,6 +5,10 @@ For reference:
 * [A clone of the Donut Slack app that made in Voyage 2 and described as "beautifully done"](https://chingu-coders.github.io/Voyage2-Owls-07/)
 * [The original page at the time of the clone](https://web.archive.org/web/20170924131757/https://www.donut.ai/)
 
+## Contents
+### [[Atomist Page Dissection|Atomist Page Dissection]]
+### Project Workflow
+### Project Style Guide
 ## An initial dissection 
 (thank you AlexPR!)
 ### Slice 1 - Nav bar and header
