@@ -38,9 +38,3 @@ BOOM
 
 
  
-
-
-
-
-Work in `feature` branch. When ready to merge, fetch `development` branch, merge into `feature` locally, fix conflicts locally. then pusk to the fork, and then pull request into `origin/development`
-
