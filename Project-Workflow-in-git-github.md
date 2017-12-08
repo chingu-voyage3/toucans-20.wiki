@@ -22,15 +22,15 @@ Work on your feature one personal branch. You can name this anything you want. D
 To create a branch run `git checkout -b YOUR-CHOSEN-BRANCH-NAME`
 
 When you're ready with your feature and it works on your local:
-1. Fetch the development branch from the origin master
+1. Fetch the development branch from the origin master.   
   `git fetch upstream development`
-2. Merge it into your feature branch locally. If there are conflicts, [resolve them](https://help.github.com/articles/addressing-merge-conflicts/).
+2. Merge it into your feature branch locally. If there are conflicts, [resolve them](https://help.github.com/articles/addressing-merge-conflicts/).   
  `git merge YOUR-BRANCH-NAME upstream/development`
-3. Make sure your `master` is up to date.
-4. Push local `master `and `YOUR-BRANCH-NAME` feature branch into your fork
- `git push origin master`
- `git push origin YOUR-BRANCH-NAME`
-5. Create a pull requst to pull onto the chingu-voyage3/toucans-20 `development` branch from the  YOUR-BRANCH-NAME in your Fork. Fix any issues - there shouldnt be any because you fixed all conflicts locally, but in the event that someone already made changes to the branch while you were doing the avbove steps, you can review the changes and merge solve the conflict in github. We'll cross this bridge when we get to it). Approve the request yourself is there are no issues.
+3. Make sure your `master` is up to date.   
+4. Push local `master `and `YOUR-BRANCH-NAME` feature branch into your fork.   
+ `git push origin master`   
+ `git push origin YOUR-BRANCH-NAME`   
+5. Create a pull requst to pull onto the chingu-voyage3/toucans-20 `development` branch from the  YOUR-BRANCH-NAME in your Fork. Fix any issues - there shouldnt be any because you fixed all conflicts locally, but in the event that someone already made changes to the branch while you were doing the avbove steps, you can review the changes and merge solve the conflict in github. We'll cross this bridge when we get to it). Approve the request yourself is there are no issues.   
 6. Request to pull the chingu-voyage3/toucans-20 `development` branch into the `master` branch. let this request be reviewed by team members. 
 
 BOOM
