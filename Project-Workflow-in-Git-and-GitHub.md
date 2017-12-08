@@ -8,9 +8,9 @@
 `git remote add upstream https://github.com/chingu-voyage3/toucans-20.git`
 
 ## Workflow
-The origin will have a `master` branch and a `development `branch
+The upstreamwill have a `master` branch and a `development `branch
 
-Run `git status` regularly to see if your local `master `is up to date. If not, follow the below steps to keep local `master` always up to date with `origin/master`. 
+Run `git status` regularly to see if your local `master `is up to date. If not, follow the below steps to keep local `master` always up to date with `upstream/master`. 
 1.  Check out master.    
     `git checkout master`
 2.  Pull the master branch from the upstream repository. 
