@@ -14,7 +14,7 @@ Run `git status` regularly to see if your local `master `is up to date. If not, 
 1.  Check out master.    
     `git checkout master`
 2.  Pull the master branch from the upstream repository. 
-    `git pull https://github.com/chingu-voyage3/toucans-20.gi master`
+    `git pull upstream master`
 3.  Commit the merge.
 
 Work on your feature one personal branch. You can name this anything you want. Do not work on your local master branch, because it will make it more difficult to keep your local in sync with the remote. 
@@ -22,7 +22,8 @@ Work on your feature one personal branch. You can name this anything you want. D
 To create a branch run `git checkout -b YOUR-CHOSEN-BRANCH-NAME`
 
 When you're ready with your feature and it works on your local:
-1.fetch the development branch from the origin master, 
+1.Fetch the development branch from the origin master
+  git fetch upstream development
 2.Merge it into your feature branch locally. If there are conflicts, [resolve them](https://help.github.com/articles/addressing-merge-conflicts/).
 3. Make sure your master is up to date, (one of the regular checks you should do it here)
 4. Push local `master `and `local` feature branch into your fork
