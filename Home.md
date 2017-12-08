@@ -8,5 +8,5 @@ For reference:
 ## Contents
 ### [[Timeline|Timeline]]
 ### [[Atomist Page Dissection|Atomist Page Dissection]]
-### [[Project Workflow|Project Workflow]]
+### [[Project Workflow in Git and GitHub|Project Workflow in Git and GitHub]]
 ### [[Project Style Guide|Project Style Guide]]
