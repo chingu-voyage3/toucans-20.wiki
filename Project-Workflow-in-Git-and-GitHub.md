@@ -30,7 +30,7 @@ When you're ready with your feature and it works on your local:
 4. Push local `master `and `YOUR-BRANCH-NAME` feature branch into your fork.   
  `git push origin master`   
  `git push origin YOUR-BRANCH-NAME`   
-5. Create a pull requst to pull onto the chingu-voyage3/toucans-20 `development` branch from the  YOUR-BRANCH-NAME in your Fork. Fix any issues - there shouldnt be any because you fixed all conflicts locally, but in the event that someone already made changes to the branch while you were doing the above steps, you can review the changes and merge solve the conflict in GitHub. We'll cross this bridge when we get to it. Approve the request yourself if there are no issues.   
+5. Create a pull request to pull onto the chingu-voyage3/toucans-20 `development` branch from the  YOUR-BRANCH-NAME in your Fork. Fix any issues - there shouldn't be any because you fixed all conflicts locally, but in the event that someone already made changes to the branch while you were doing the above steps, you can review the changes and merge solve the conflict in GitHub. We'll cross this bridge when we get to it. Approve the request yourself if there are no issues.   
 6. Request to pull the chingu-voyage3/toucans-20 `development` branch into the `master` branch. Let this request be reviewed by team members. 
 
 BOOM
